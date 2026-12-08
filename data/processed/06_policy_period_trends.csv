@@ -1,0 +1,5 @@
+policy_period,Series_Label,period_start,period_end,months_in_period,months_with_volume,average_monthly_volume_million,average_monthly_value_trillion
+1. Baseline,NIBSS Instant Payment (NIP),1/1/2021,10/1/2022,22,3,390.98,26.26
+2. Transition,NIBSS Instant Payment (NIP),11/1/2022,12/1/2022,2,1,492.2,40.5
+3. Acute Cash Shortage,NIBSS Instant Payment (NIP),1/1/2023,3/1/2023,3,3,832.97,41.3
+4. Post-Crisis Recovery,NIBSS Instant Payment (NIP),4/1/2023,12/1/2024,21,21,874.44,74.04

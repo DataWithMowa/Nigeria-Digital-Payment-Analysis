@@ -1,0 +1,5 @@
+Period,Transaction_Volume,transaction_value_trillion,Data_Status,Notes
+2021,1599187337,21.23,Actual - user-supplied CBN annual/H1 table,CBN total e-payment excludes cheques and MMOs; retain these as separate reported categories.
+2022,1506991903,32.65,Actual - user-supplied CBN annual/H1 table,CBN total e-payment excludes cheques and MMOs; retain these as separate reported categories.
+2023,1012277981,28.21,Actual - user-supplied CBN annual/H1 table,CBN total e-payment excludes cheques and MMOs; retain these as separate reported categories.
+2024 H1,496436959,12.21,Actual - user-supplied CBN annual/H1 table,2024 covers January-June only; do not compare directly with full-year totals.

@@ -1,0 +1,26 @@
+Month,Year,Month_Name,Transaction_Volume_Million,Transaction_Value_NGN_Trillion,NIBSS_Data_Status,NIBSS_Notes
+1/1/2023,2023,Jan,541,38.8,Reported / rounded,"Broad NIBSS e-payment monthly series; January volume has a competing 638M figure in another secondary report, so 541M is retained as the series value supplied for this dataset."
+2/1/2023,2023,Feb,787.9,36.8,Reported / rounded,"Broad NIBSS e-payment monthly series; January volume has a competing 638M figure in another secondary report, so 541M is retained as the series value supplied for this dataset."
+3/1/2023,2023,Mar,1170,48.3,Reported / rounded,"Broad NIBSS e-payment monthly series; January volume has a competing 638M figure in another secondary report, so 541M is retained as the series value supplied for this dataset."
+4/1/2023,2023,Apr,813.9,41.3,Reported / rounded,"Broad NIBSS e-payment monthly series; January volume has a competing 638M figure in another secondary report, so 541M is retained as the series value supplied for this dataset."
+5/1/2023,2023,May,771.8,45.9,Reported / rounded,"Broad NIBSS e-payment monthly series; January volume has a competing 638M figure in another secondary report, so 541M is retained as the series value supplied for this dataset."
+6/1/2023,2023,Jun,729.06,45.3,Reported / rounded,"Broad NIBSS e-payment monthly series; January volume has a competing 638M figure in another secondary report, so 541M is retained as the series value supplied for this dataset."
+7/1/2023,2023,Jul,743.15,47.4,Reported / rounded,"Broad NIBSS e-payment monthly series; January volume has a competing 638M figure in another secondary report, so 541M is retained as the series value supplied for this dataset."
+8/1/2023,2023,Aug,755.94,50.9,Reported / rounded,"Broad NIBSS e-payment monthly series; January volume has a competing 638M figure in another secondary report, so 541M is retained as the series value supplied for this dataset."
+9/1/2023,2023,Sep,745,51,Reported / rounded,"Broad NIBSS e-payment monthly series; January volume has a competing 638M figure in another secondary report, so 541M is retained as the series value supplied for this dataset."
+10/1/2023,2023,Oct,807.69,59,Reported / rounded,"Broad NIBSS e-payment monthly series; January volume has a competing 638M figure in another secondary report, so 541M is retained as the series value supplied for this dataset."
+11/1/2023,2023,Nov,828.17,63.6,Reported / rounded,"Broad NIBSS e-payment monthly series; January volume has a competing 638M figure in another secondary report, so 541M is retained as the series value supplied for this dataset."
+12/1/2023,2023,Dec,968.59,71.9,Reported / rounded,"Broad NIBSS e-payment monthly series; January volume has a competing 638M figure in another secondary report, so 541M is retained as the series value supplied for this dataset."
+1/1/2024,2024,Jan,887.58,72.11,Reported / rounded,Broad NIBSS e-payment monthly series; not NIP-only.
+2/1/2024,2024,Feb,905,79.33,Reported / rounded,Broad NIBSS e-payment monthly series; not NIP-only.
+3/1/2024,2024,Mar,986.6,83.05,Reported / rounded,Broad NIBSS e-payment monthly series; not NIP-only.
+4/1/2024,2024,Apr,953.6,75,Reported / rounded,Broad NIBSS e-payment monthly series; not NIP-only.
+5/1/2024,2024,May,1020,87.8,Estimated,May value estimated from annual/monthly reconciliation supplied.
+6/1/2024,2024,Jun,871.66,79.6,Reported / rounded,Broad NIBSS e-payment monthly series; not NIP-only.
+7/1/2024,2024,Jul,907,89.5,Reported / rounded,Broad NIBSS e-payment monthly series; not NIP-only.
+8/1/2024,2024,Aug,859.76,90.8,Estimated,"August volume is an implied residual: 11.2B annual volume less 10,340.24M published monthly volumes; subject to rounding."
+9/1/2024,2024,Sep,935,93.5,Reported / rounded,Broad NIBSS e-payment monthly series; not NIP-only.
+10/1/2024,2024,Oct,980.3,103.21,Reported / rounded,Broad NIBSS e-payment monthly series; not NIP-only.
+11/1/2024,2024,Nov,931.3,109.53,Reported / rounded,Broad NIBSS e-payment monthly series; not NIP-only.
+12/1/2024,2024,Dec,962.2,115.12,Reported / rounded,Broad NIBSS e-payment monthly series; not NIP-only.
+,,,1428.58,,,
