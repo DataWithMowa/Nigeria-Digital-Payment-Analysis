@@ -228,6 +228,7 @@ Additional project materials are available in this repository:
 - `docs/` – Technical report, data dictionary and source documentation.
 - `images/` – Dashboard screenshots.
 - `data/` – Selected processed datasets, where available.
+- `tableau/` - Tableau workbook with its supporting extracts, resources, sheets, calculations and dashboard layouts.
 
 ---
 
