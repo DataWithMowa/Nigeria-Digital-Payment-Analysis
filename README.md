@@ -4,7 +4,8 @@
 
 <img width="2560" height="640" alt="digital-payment-banner" src="https://github.com/user-attachments/assets/76b457ff-743b-41d2-90c4-bf1218f8b7c7" />
 
-An end-to-end data analytics project exploring Nigeria's digital payment trends between 2021 and 2024, with particular attention to the 2023 naira redesign and cash shortage.
+### If another major cash disruption happens in Nigeria, what can banks, fintechs and businesses learn from the 2023 experience to prepare better?
+This is the story behind this end-to-end data analytics project exploring Nigeria's digital payment trends between 2021 and 2024, with particular attention to the 2023 naira redesign and cash shortage.
 
 ---
 
@@ -129,7 +130,7 @@ The project followed these stages:
 
 ## 6. Interactive Tableau Dashboards
 
-**[View the Interactive Tableau Dashboard](https://public.tableau.com:9443/views/NigeriaDigitalPaymentProject/01DigitalPaymentTrends?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+**[View the Interactive Tableau Dashboard](https://public.tableau.com/app/profile/mowaninuola.umarudeen/viz/NigeriaDigitalPaymentProject/01DigitalPaymentTrends)**
 
 The project contains four dashboards:
 
