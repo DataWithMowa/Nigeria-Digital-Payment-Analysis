@@ -102,6 +102,8 @@ That is the real-world value of this project. It turns historical data into less
 
 These findings suggest that digital payment activity remained high beyond the immediate cash shortage period. However, the growth of digital payments did not mean that Nigerians stopped relying on cash.
 
+In a nutshell, yes, digital payment activity increased in Nigeria and remained high even after the 2023 cash shortage.
+
 ---
 
 ## 4. Tools and Technologies
